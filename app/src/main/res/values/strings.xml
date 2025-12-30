@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SpotMe</string>
+        <string name="icon_home">🏠</string>
+        <string name="icon_car">🚗</string>
+        <string name="icon_stats">📊</string>
+        <string name="icon_person">👤</string>
+        <string name="icon_history">📋</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+</resources>
